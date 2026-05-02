@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Shop Gucci Antigravity — Browse futuristic clothing, footwear, and accessories. Luxury fashion redefined.">
+    <title>Shop — Gucci Antigravity</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- ── NAVBAR ── -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">Gucci <span>Antigravity</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="product.html">Product</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+                    🛒 <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ── PAGE HERO ── -->
+    <section class="page-hero">
+        <div class="page-hero-bg"></div>
+        <div class="container">
+            <h1>The <span class="text-gradient">Shop</span></h1>
+            <p>Discover pieces crafted for those who dare to float above the ordinary.</p>
+        </div>
+    </section>
+
+    <!-- ── SHOP CONTENT ── -->
+    <section class="section" style="padding-top: 20px;">
+        <div class="container">
+            <!-- Controls -->
+            <div class="shop-controls reveal">
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="all"
+                        onclick="filterProducts('all', this)">All</button>
+                    <button class="filter-tab" data-filter="clothing"
+                        onclick="filterProducts('clothing', this)">Clothing</button>
+                    <button class="filter-tab" data-filter="footwear"
+                        onclick="filterProducts('footwear', this)">Footwear</button>
+                    <button class="filter-tab" data-filter="accessories"
+                        onclick="filterProducts('accessories', this)">Accessories</button>
+                </div>
+                <select class="sort-select" id="sortSelect" onchange="sortProducts(this.value)">
+                    <option value="default">Sort by: Featured</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="name">Name: A to Z</option>
+                </select>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="product-grid" id="productGrid">
+                <!-- Clothing -->
+                <div class="product-card reveal" data-category="clothing" data-name="Nebula Jacket" data-price="2450"
+                    data-img="images/hero-jacket.png">
+                    <div class="product-card-img">
+                        <span class="product-badge">New</span>
+                        <img src="images/hero-jacket.png" alt="Nebula Jacket">
+                        <button class="btn btn-primary btn-sm quick-add" onclick="addToCart(this)">Add to Cart</button>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="category">Clothing</span>
+                        <h4><a href="product.html">Nebula Jacket</a></h4>
+                        <span class="price">$2,450</span>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="clothing" data-name="Stellar Dress" data-price="3100"
+                    data-img="images/product-dress.png">
+                    <div class="product-card-img">
+                        <img src="images/product-dress.png" alt="Stellar Dress">
+                        <button class="btn btn-primary btn-sm quick-add" onclick="addToCart(this)">Add to Cart</button>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="category">Clothing</span>
+                        <h4><a href="product.html">Stellar Dress</a></h4>
+                        <span class="price">$3,100</span>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="clothing" data-name="Void Trench Coat" data-price="4200"
+                    data-img="images/hero-jacket.png">
+                    <div class="product-card-img">
+                        <span class="product-badge">Exclusive</span>
+                        <img src="images/hero-jacket.png" alt="Void Trench Coat">
+                        <button class="btn btn-primary btn-sm quick-add" onclick="addToCart(this)">Add to Cart</button>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="category">Clothing</span>
+                        <h4><a href="product.html">Void Trench Coat</a></h4>
+                        <span class="price">$4,200</span>
+                    </div>
+                </div>
+
+                <!-- Footwear -->
+                <div class="product-card reveal" data-category="footwear" data-name="Zero-G Sneakers" data-price="1280"
+                    data-img="images/hero-sneakers.png">
+                    <div class="product-card-img">
+                        <img src="images/hero-sneakers.png" alt="Zero-G Sneakers">
+                        <button class="btn btn-primary btn-sm quick-add" onclick="addToCart(this)">Add to Cart</button>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="category">Footwear</span>
+                        <h4><a href="product.html">Zero-G Sneakers</a></h4>
+                        <span class="price">$1,280</span>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="footwear" data-name="Pulsar Boots" data-price="1890"
+                    data-img="images/product-boots.png">
+                    <div class="product-card-img">
+                        <span class="product-badge">Hot</span>
+                        <img src="images/product-boots.png" alt="Pulsar Boots">
+                        <button class="btn btn-primary btn-sm quick-add" onclick="addToCart(this)">Add to Cart</button>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="category">Footwear</span>
+                        <h4><a href="product.html">Pulsar Boots</a></h4>
+                        <span class="price">$1,890</span>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="footwear" data-name="Comet Loafers" data-price="980"
+                    data-img="images/hero-sneakers.png">
+                    <div class="product-card-img">
+                        <img src="images/hero-sneakers.png" alt="Comet Loafers">
+                        <button class="btn btn-primary btn-sm quick-add" onclick="addToCart(this)">Add to Cart</button>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="category">Footwear</span>
+                        <h4><a href="product.html">Comet Loafers</a></h4>
+                        <span class="price">$980</span>
+                    </div>
+                </div>
+
+                <!-- Accessories -->
+                <div class="product-card reveal" data-category="accessories" data-name="Orbit Sunglasses"
+                    data-price="890" data-img="images/hero-sunglasses.png">
+                    <div class="product-card-img">
+                        <img src="images/hero-sunglasses.png" alt="Orbit Sunglasses">
+                        <button class="btn btn-primary btn-sm quick-add" onclick="addToCart(this)">Add to Cart</button>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="category">Accessories</span>
+                        <h4><a href="product.html">Orbit Sunglasses</a></h4>
+                        <span class="price">$890</span>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="accessories" data-name="Cosmos Handbag"
+                    data-price="3400" data-img="images/product-bag.png">
+                    <div class="product-card-img">
+                        <span class="product-badge">New</span>
+                        <img src="images/product-bag.png" alt="Cosmos Handbag">
+                        <button class="btn btn-primary btn-sm quick-add" onclick="addToCart(this)">Add to Cart</button>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="category">Accessories</span>
+                        <h4><a href="product.html">Cosmos Handbag</a></h4>
+                        <span class="price">$3,400</span>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="accessories" data-name="Eclipse Watch" data-price="5600"
+                    data-img="images/hero-sunglasses.png">
+                    <div class="product-card-img">
+                        <span class="product-badge">Limited</span>
+                        <img src="images/hero-sunglasses.png" alt="Eclipse Watch">
+                        <button class="btn btn-primary btn-sm quick-add" onclick="addToCart(this)">Add to Cart</button>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="category">Accessories</span>
+                        <h4><a href="product.html">Eclipse Watch</a></h4>
+                        <span class="price">$5,600</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Gucci <span>Antigravity</span></h3>
+                    <p>Redefining luxury fashion through the lens of weightlessness and cosmic aesthetics.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">📸</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="YouTube">🎬</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="shop.html">Clothing</a></li>
+                        <li><a href="shop.html">Footwear</a></li>
+                        <li><a href="shop.html">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gucci Antigravity. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CART DRAWER -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-header">
+            <h3>Your Cart</h3>
+            <span class="cart-close" id="cartClose">✕</span>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty" id="cartEmpty"><span class="icon">🛒</span>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-drawer-footer">
+            <div class="cart-total"><span>Total</span><span id="cartTotal">$0</span></div>
+            <button class="btn btn-primary" style="width:100%;"
+                onclick="alert('Checkout coming soon!')">Checkout</button>
+        </div>
+    </div>
+
+    <!-- CHATBOT -->
+    <div class="chatbot-toggle" id="chatbotToggle" aria-label="Open chatbot">💬</div>
+    <div class="chatbot-panel" id="chatbotPanel">
+        <div class="chatbot-header">
+            <div class="chatbot-avatar">✨</div>
+            <div class="chatbot-header-info">
+                <h4>Antigravity Assist</h4>
+                <p>● Online</p>
+            </div>
+        </div>
+        <div class="chatbot-messages" id="chatMessages">
+            <div class="chat-msg bot">Welcome to Gucci Antigravity! 🚀 How can I help you today?</div>
+        </div>
+        <div class="chat-suggestions" id="chatSuggestions">
+            <button class="chat-suggestion" onclick="sendSuggestion('Shipping info')">Shipping info</button>
+            <button class="chat-suggestion" onclick="sendSuggestion('Return policy')">Return policy</button>
+            <button class="chat-suggestion" onclick="sendSuggestion('Size guide')">Size guide</button>
+            <button class="chat-suggestion" onclick="sendSuggestion('Collections')">Collections</button>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatInput" placeholder="Type your message..."
+                onkeypress="if(event.key==='Enter')sendChat()">
+            <button onclick="sendChat()" aria-label="Send message">➤</button>
+        </div>
+    </div>
+
+    <div class="toast" id="toast"><span class="toast-icon">✓</span><span id="toastMsg">Item added to cart</span></div>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Gucci Antigravity — Reach out to our team. We'd love to hear from you.">
+    <title>Contact — Gucci Antigravity</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- ── NAVBAR ── -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">Gucci <span>Antigravity</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="product.html">Product</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+                    🛒 <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ── PAGE HERO ── -->
+    <section class="page-hero">
+        <div class="page-hero-bg"></div>
+        <div class="container">
+            <h1>Get in <span class="text-gradient">Touch</span></h1>
+            <p>We'd love to hear from you. Reach out and let's create something extraordinary.</p>
+        </div>
+    </section>
+
+    <!-- ── CONTACT SECTION ── -->
+    <section class="section contact-section" style="padding-top: 40px;">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Info -->
+                <div class="contact-info reveal">
+                    <h2>Let's <span class="text-gradient">Connect</span></h2>
+                    <p>Whether you have a question about our collections, need styling advice, or want to explore
+                        collaboration opportunities — our team is here for you.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="icon-circle">📍</div>
+                            <div class="detail-text">
+                                <h4>Visit Us</h4>
+                                <p>Via Monte Napoleone 8, 20121 Milan, Italy</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="icon-circle">📧</div>
+                            <div class="detail-text">
+                                <h4>Email</h4>
+                                <p>hello@gucciantigravity.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="icon-circle">📞</div>
+                            <div class="detail-text">
+                                <h4>Call</h4>
+                                <p>+39 02 7600 1234</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="icon-circle">🕐</div>
+                            <div class="detail-text">
+                                <h4>Hours</h4>
+                                <p>Mon – Sat: 10:00 – 20:00 CET</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h4
+                        style="margin-bottom: 16px; font-family: var(--font-body); font-size: 0.85rem; letter-spacing: 2px; text-transform: uppercase;">
+                        Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">📸</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="YouTube">🎬</a>
+                        <a href="#" aria-label="TikTok">🎵</a>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="contact-form reveal" id="contactFormWrapper">
+                    <form id="contactForm" onsubmit="handleContactSubmit(event)">
+                        <div class="form-group" id="nameGroup">
+                            <label for="contactName">Your Name</label>
+                            <input type="text" id="contactName" placeholder="Full name">
+                            <span class="error-msg">Please enter your name</span>
+                        </div>
+                        <div class="form-group" id="emailGroup">
+                            <label for="contactEmail">Email Address</label>
+                            <input type="email" id="contactEmail" placeholder="name@example.com">
+                            <span class="error-msg">Please enter a valid email</span>
+                        </div>
+                        <div class="form-group" id="messageGroup">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" placeholder="How can we help you?"></textarea>
+                            <span class="error-msg">Please enter your message</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-glow" style="width: 100%;">Send
+                            Message</button>
+                    </form>
+
+                    <div class="form-success" id="formSuccess">
+                        <span class="check">✨</span>
+                        <h3>Message Sent!</h3>
+                        <p style="color: var(--text-secondary); margin-top: 8px;">Thank you for reaching out. We'll get
+                            back to you within 24 hours.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── MAP PLACEHOLDER ── -->
+    <section style="padding: 0 0 80px;">
+        <div class="container">
+            <div class="reveal"
+                style="background: var(--bg-card); border: 1px solid rgba(255,255,255,0.04); border-radius: var(--radius-lg); height: 300px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+                <div style="text-align: center; color: var(--text-muted);">
+                    <p style="font-size: 2rem; margin-bottom: 8px;">🗺️</p>
+                    <p style="font-size: 0.9rem;">Via Monte Napoleone 8, Milan</p>
+                    <p style="font-size: 0.75rem; margin-top: 4px;">Interactive map coming soon</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Gucci <span>Antigravity</span></h3>
+                    <p>Redefining luxury fashion through the lens of weightlessness and cosmic aesthetics.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">📸</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="YouTube">🎬</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="shop.html">Clothing</a></li>
+                        <li><a href="shop.html">Footwear</a></li>
+                        <li><a href="shop.html">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gucci Antigravity. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CART DRAWER -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-header">
+            <h3>Your Cart</h3>
+            <span class="cart-close" id="cartClose">✕</span>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty" id="cartEmpty"><span class="icon">🛒</span>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-drawer-footer">
+            <div class="cart-total"><span>Total</span><span id="cartTotal">$0</span></div>
+            <button class="btn btn-primary" style="width:100%;"
+                onclick="alert('Checkout coming soon!')">Checkout</button>
+        </div>
+    </div>
+
+    <!-- CHATBOT -->
+    <div class="chatbot-toggle" id="chatbotToggle" aria-label="Open chatbot">💬</div>
+    <div class="chatbot-panel" id="chatbotPanel">
+        <div class="chatbot-header">
+            <div class="chatbot-avatar">✨</div>
+            <div class="chatbot-header-info">
+                <h4>Antigravity Assist</h4>
+                <p>● Online</p>
+            </div>
+        </div>
+        <div class="chatbot-messages" id="chatMessages">
+            <div class="chat-msg bot">Welcome to Gucci Antigravity! 🚀 How can I help you today?</div>
+        </div>
+        <div class="chat-suggestions" id="chatSuggestions">
+            <button class="chat-suggestion" onclick="sendSuggestion('Shipping info')">Shipping info</button>
+            <button class="chat-suggestion" onclick="sendSuggestion('Return policy')">Return policy</button>
+            <button class="chat-suggestion" onclick="sendSuggestion('Size guide')">Size guide</button>
+            <button class="chat-suggestion" onclick="sendSuggestion('Collections')">Collections</button>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatInput" placeholder="Type your message..."
+                onkeypress="if(event.key==='Enter')sendChat()">
+            <button onclick="sendChat()" aria-label="Send message">➤</button>
+        </div>
+    </div>
+
+    <div class="toast" id="toast"><span class="toast-icon">✓</span><span id="toastMsg">Item added to cart</span></div>
+    <script src="script.js"></script>
+</body>
+
+</html>

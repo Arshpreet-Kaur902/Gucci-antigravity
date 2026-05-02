@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Nebula Jacket — Gucci Antigravity. A gravity-defying leather jacket with metallic accents and neon trim.">
+    <title>Nebula Jacket — Gucci Antigravity</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- ── NAVBAR ── -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">Gucci <span>Antigravity</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="product.html" class="active">Product</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+                    🛒 <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ── PRODUCT DETAIL ── -->
+    <section class="product-detail section">
+        <div class="container">
+            <div class="product-detail-grid">
+                <!-- Gallery -->
+                <div class="product-gallery" id="productGallery">
+                    <img src="images/hero-jacket.png" alt="Nebula Jacket" id="mainProductImg">
+                    <div class="zoom-overlay"></div>
+                </div>
+
+                <!-- Info -->
+                <div class="product-info reveal">
+                    <p class="breadcrumb">
+                        <a href="index.html">Home</a> / <a href="shop.html">Shop</a> / <a href="shop.html">Clothing</a>
+                        / <span>Nebula Jacket</span>
+                    </p>
+                    <span class="product-category">Clothing</span>
+                    <h1>Nebula Jacket</h1>
+                    <p class="product-price">$2,450</p>
+                    <p class="product-description">
+                        Crafted from our proprietary AeroWeave™ fabric, the Nebula Jacket is the pinnacle of futuristic
+                        outerwear. Featuring subtle metallic silver accents and neon purple glowing trim that activates
+                        in low-light environments. The jacket's internal temperature regulation system adapts to your
+                        body heat, keeping you comfortable from the runway to the cosmos.
+                    </p>
+
+                    <!-- Size Selector -->
+                    <div class="size-selector">
+                        <label>Select Size</label>
+                        <div class="size-options">
+                            <button class="size-option" onclick="selectSize(this)">XS</button>
+                            <button class="size-option" onclick="selectSize(this)">S</button>
+                            <button class="size-option active" onclick="selectSize(this)">M</button>
+                            <button class="size-option" onclick="selectSize(this)">L</button>
+                            <button class="size-option" onclick="selectSize(this)">XL</button>
+                        </div>
+                    </div>
+
+                    <!-- Actions -->
+                    <div class="product-actions" data-name="Nebula Jacket" data-price="2450"
+                        data-img="images/hero-jacket.png">
+                        <button class="btn btn-primary btn-glow" onclick="addToCartDetail()">Add to Cart</button>
+                        <button class="btn btn-outline">♡ Wishlist</button>
+                    </div>
+
+                    <!-- Meta -->
+                    <div class="product-meta">
+                        <p><span>SKU:</span> GA-NJ-2026</p>
+                        <p><span>Material:</span> AeroWeave™ Composite</p>
+                        <p><span>Ships in:</span> 3–5 business days</p>
+                        <p><span>Care:</span> Professional cleaning recommended</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── RELATED PRODUCTS ── -->
+    <section class="section" style="background: var(--bg-secondary); border-top: 1px solid rgba(255,255,255,0.04);">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="label">You May Also Like</span>
+                <h2>Related <span class="text-gradient">Products</span></h2>
+            </div>
+            <div class="product-grid">
+                <div class="product-card reveal" data-name="Stellar Dress" data-price="3100"
+                    data-img="images/product-dress.png">
+                    <div class="product-card-img">
+                        <img src="images/product-dress.png" alt="Stellar Dress">
+                        <button class="btn btn-primary btn-sm quick-add" onclick="addToCart(this)">Add to Cart</button>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="category">Clothing</span>
+                        <h4><a href="product.html">Stellar Dress</a></h4>
+                        <span class="price">$3,100</span>
+                    </div>
+                </div>
+                <div class="product-card reveal" data-name="Zero-G Sneakers" data-price="1280"
+                    data-img="images/hero-sneakers.png">
+                    <div class="product-card-img">
+                        <img src="images/hero-sneakers.png" alt="Zero-G Sneakers">
+                        <button class="btn btn-primary btn-sm quick-add" onclick="addToCart(this)">Add to Cart</button>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="category">Footwear</span>
+                        <h4><a href="product.html">Zero-G Sneakers</a></h4>
+                        <span class="price">$1,280</span>
+                    </div>
+                </div>
+                <div class="product-card reveal" data-name="Orbit Sunglasses" data-price="890"
+                    data-img="images/hero-sunglasses.png">
+                    <div class="product-card-img">
+                        <img src="images/hero-sunglasses.png" alt="Orbit Sunglasses">
+                        <button class="btn btn-primary btn-sm quick-add" onclick="addToCart(this)">Add to Cart</button>
+                    </div>
+                    <div class="product-card-body">
+                        <span class="category">Accessories</span>
+                        <h4><a href="product.html">Orbit Sunglasses</a></h4>
+                        <span class="price">$890</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Gucci <span>Antigravity</span></h3>
+                    <p>Redefining luxury fashion through the lens of weightlessness and cosmic aesthetics.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">📸</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="YouTube">🎬</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="shop.html">Clothing</a></li>
+                        <li><a href="shop.html">Footwear</a></li>
+                        <li><a href="shop.html">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gucci Antigravity. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CART DRAWER -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-header">
+            <h3>Your Cart</h3>
+            <span class="cart-close" id="cartClose">✕</span>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty" id="cartEmpty"><span class="icon">🛒</span>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-drawer-footer">
+            <div class="cart-total"><span>Total</span><span id="cartTotal">$0</span></div>
+            <button class="btn btn-primary" style="width:100%;"
+                onclick="alert('Checkout coming soon!')">Checkout</button>
+        </div>
+    </div>
+
+    <!-- CHATBOT -->
+    <div class="chatbot-toggle" id="chatbotToggle" aria-label="Open chatbot">💬</div>
+    <div class="chatbot-panel" id="chatbotPanel">
+        <div class="chatbot-header">
+            <div class="chatbot-avatar">✨</div>
+            <div class="chatbot-header-info">
+                <h4>Antigravity Assist</h4>
+                <p>● Online</p>
+            </div>
+        </div>
+        <div class="chatbot-messages" id="chatMessages">
+            <div class="chat-msg bot">Welcome to Gucci Antigravity! 🚀 How can I help you today?</div>
+        </div>
+        <div class="chat-suggestions" id="chatSuggestions">
+            <button class="chat-suggestion" onclick="sendSuggestion('Shipping info')">Shipping info</button>
+            <button class="chat-suggestion" onclick="sendSuggestion('Return policy')">Return policy</button>
+            <button class="chat-suggestion" onclick="sendSuggestion('Size guide')">Size guide</button>
+            <button class="chat-suggestion" onclick="sendSuggestion('Collections')">Collections</button>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatInput" placeholder="Type your message..."
+                onkeypress="if(event.key==='Enter')sendChat()">
+            <button onclick="sendChat()" aria-label="Send message">➤</button>
+        </div>
+    </div>
+
+    <div class="toast" id="toast"><span class="toast-icon">✓</span><span id="toastMsg">Item added to cart</span></div>
+    <script src="script.js"></script>
+</body>
+
+</html>
